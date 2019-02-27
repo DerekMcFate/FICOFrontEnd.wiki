@@ -1,11 +1,17 @@
 ### User Cases
 
 Use Cases
+
 **Title**: Web Dashboard
+
 **Primary Actor**: Fraud Manager
+
 **Scope**: Browser Application
+
 **Level**: A customizable web interface where the user can view fraud data from various analysts such that they can easily optimize where fraud cases should be sent and tell if there is any anomalous fraud data.
+
 **Story**: User should be able to configure the web interface through the ability drag and drop web UI elements to create a customized dashboard.
+
 * User should be able to manage my own account information.
 * User should be able to view an information overview of all financial data among select analysts.
 * User should be able to view specific data such as: types of fraud, case throughput, fraud results, false positives, and fraud analyst info on an analyst by analyst basis.
