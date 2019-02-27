@@ -1,6 +1,4 @@
-### User Cases
-
-Use Cases
+### Use Cases
 
 **Title**: Web Dashboard
 
