@@ -1,1 +1,3 @@
 ### Project Deliverables
+
+At the end of the project we will have delivered an Angular dashboard application consisting of four reactive web pages: a Home page, an Analyst page, a Queue page, and a Model page. The Home page will contain a general overview of results from the three sub pages. The Analyst page will show information about the analysts and their efficiency. The Queue page will show the rate of queues processed each day and the most/least efficient analysts. The model page will show overall model efficiency as well as which models are working best.
